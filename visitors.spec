@@ -1,7 +1,7 @@
 Summary:	Process a web log file for visitor statistics
 Name:		visitors
 Version:	1.1
-Release:	10
+Release:	11
 License:	GPL
 Group:		File tools
 URL:		https://www.stedee.id.au/visitors
